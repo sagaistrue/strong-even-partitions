@@ -1,0 +1,6 @@
+name = "strongeven"
+defaultTargets = ["StrongEvenCore"]
+allowNonModules = true
+
+[[lean_lib]]
+name = "StrongEvenCore"
